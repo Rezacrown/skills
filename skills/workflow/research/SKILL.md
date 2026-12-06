@@ -9,8 +9,8 @@ Delegate information gathering and synthesis on any topic (technical, news, indu
 
 ## Choosing the subagent in Antigravity
 
-- **Codebase-only investigation** (no external sources needed): dispatch `invoke_subagent` with `TypeName: "research"`.
-- **External sources** (web, news, official announcements, docs, specs, papers, public discussions): dispatch `invoke_subagent` with `TypeName: "self"` (the built-in `research` subagent has no network access).
+- **Codebase-only investigation** (no external sources needed): dispatch `invoke_subagent` with `TypeName: "explorer"` (falling back to `"research"`).
+- **External sources** (web, news, official announcements, docs, specs, papers, public discussions): dispatch `invoke_subagent` with `TypeName: "researcher"` (falling back to `"self"`, since the built-in `research` subagent has no network access).
 
 ## Research discipline
 

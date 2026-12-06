@@ -19,13 +19,13 @@ Keep subagent prompts lean using **context pointers** (paths to `docs/features/<
 Read the feature spec (`docs/features/<slug>.md`), relevant `docs/adr/`, and fetch all linked tickets (`gh issue list` / `gh issue view` or `.scratch/<slug>/tickets/`). Map the blocking edges and confirm the initial ready frontier.
 
 ### 2. Optional upfront exploration
-If multiple tickets touch unfamiliar areas, dispatch one read-only subagent (`invoke_subagent` with `TypeName: "research"`) to map the exact files, seams, and test commands once. Share its concise summary path/notes with implementers so they focus purely on implementation.
+If multiple tickets touch unfamiliar areas, dispatch one read-only subagent (`invoke_subagent` with `TypeName: "explorer"`, falling back to `"research"` if unavailable) to map the exact files, seams, and test commands once. Share its concise summary path/notes with implementers so they focus purely on implementation.
 
 ### 3. Prepare the integration branch
 Create and switch to an integration branch (e.g., `feat/<slug>`) from the target base branch. If the user wants a tracking PR, open a draft PR after the first ticket merges.
 
 ### 4. Dispatch frontier implementers in parallel
-For each ticket in the ready frontier, dispatch an implementer subagent via `invoke_subagent` (`TypeName: "self"`, `Workspace: "share"` — or `"branch"` if full clone isolation is needed).
+For each ticket in the ready frontier, dispatch an implementer subagent via `invoke_subagent` (`TypeName: "implementer"`, falling back to `"self"` if unavailable, with `Workspace: "share"` — or `"branch"` if full clone isolation is needed).
 
 Each implementer brief must include:
 - The integration branch name to base on and stay synced with

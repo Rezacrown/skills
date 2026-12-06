@@ -44,6 +44,14 @@ Before describing a skill's exact procedure or advising to skip a step, read tha
 - **Marketing & Copy:** `product-context` (`docs/product-context.md`), `copywriting` (landing/README/UI copy, zero AI slop), `copy-editing` (tighten & de-slop), `seo` (CRO, technical/AI SEO, Next.js & frontend metadata)
 - **Web3:** `web3-architecture-grill`, `solidity`, `privy`
 
+## Composable core agents (`agents/core/`)
+
+Workflow-agnostic specialists you can combine in any order (e.g., UI-first mock -> gap check -> production integration):
+
+- **Recon & research:** `explorer` (read-only codebase map), `researcher` (web + URL/repo primary-source research)
+- **UI-first & alignment:** `ui-builder` (clickable mock UI behind clean adapter seams), `gap-checker` (read-only diff between UI mock vs. spec/ADR or issues vs. code)
+- **Production & quality:** `implementer` (scoped production code & integration, dynamically adopts domain skills from the brief), `reviewer` (read-only diff audit), `debugger` (red-loop root-cause isolation)
+
 ## Standard & meta
 
 - **Bootstrap a repo (local or remote agent)** -> `project-init`

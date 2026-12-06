@@ -19,8 +19,17 @@ agentic-skills/
 ├── .agents/
 │   ├── skills.json                   # Registers grouped skill directories for Antigravity discovery
 │   └── hooks.json                    # Passive SessionStart knowledge radar
+├── agents/
+│   └── core/                         # 7 thin, workflow-agnostic composable specialist subagents
+│       ├── explorer.md               # Read-only codebase recon & seam mapping
+│       ├── researcher.md             # Web + URL/repo primary-source research (facts vs. opinions)
+│       ├── ui-builder.md             # Clickable mock UI isolated behind clean adapter seams
+│       ├── gap-checker.md            # Read-only alignment audit (UI mock vs. spec/ADR or issues vs. code)
+│       ├── implementer.md            # Production code & integration (adopts injected domain skills)
+│       ├── reviewer.md               # Read-only adversarial diff review
+│       └── debugger.md               # Tight red-loop debugging & regression lockdown
 ├── scripts/
-│   ├── bootstrap.mjs                 # One-command installer for target repos & remote agents
+│   ├── bootstrap.mjs                 # One-command installer for skills, specialist agents, hooks & AGENTS.md
 │   └── session-radar.mjs             # Cross-platform Node ESM hook script
 └── skills/
     ├── standard/                     # Meta & repo standardization
@@ -52,7 +61,7 @@ agentic-skills/
 
 Give the remote agent this repository URL and tell it which groups you need, for example:
 
-> Clone `<your-repo-url>` into a temp directory and run `node <clone>/scripts/bootstrap.mjs . --groups standard,workflow,engineering,frontend`, then delete the temp clone and commit `.agents/` and `AGENTS.md`.
+> Clone `https://github.com/Rezacrown/skills.git` into a temp directory and run `node <clone>/scripts/bootstrap.mjs . --groups standard,workflow,engineering,frontend`, then delete the temp clone and commit `.agents/` and `AGENTS.md`.
 
 ### Local CLI Usage
 
@@ -76,6 +85,8 @@ node scripts/bootstrap.mjs /path/to/target-repo --groups all
 ```
 
 Optional flags:
+- `--agents <list>` — agent groups to install into `.agents/plugins/agentic-specialists/` (default: `core`)
+- `--no-agents` — skip installing specialist subagents
 - `--no-hooks` — skip installing `.agents/hooks.json` and `.agents/scripts/session-radar.mjs`
 - `--no-agents-md` — skip copying `AGENTS.md`
 - `--force-agents-md` — overwrite an existing `AGENTS.md` in the target repository
