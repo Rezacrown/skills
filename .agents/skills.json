@@ -1,0 +1,9 @@
+{
+  "entries": [
+    { "path": "skills/standard" },
+    { "path": "skills/workflow" },
+    { "path": "skills/technical/engineering" },
+    { "path": "skills/technical/frontend" },
+    { "path": "skills/technical/web3" }
+  ]
+}
