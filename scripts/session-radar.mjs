@@ -72,12 +72,14 @@ async function main() {
   const lines = [];
 
   const hasGlossary = existsSync(join(workspaceRoot, "docs", "glossary.md"));
+  const hasProductContext = existsSync(join(workspaceRoot, "docs", "product-context.md"));
   const adrs = listMarkdownFiles(join(workspaceRoot, "docs", "adr"));
   const features = listMarkdownFiles(join(workspaceRoot, "docs", "features"));
   const research = listMarkdownFiles(join(workspaceRoot, "docs", "research"));
 
   const docLines = [];
   if (hasGlossary) docLines.push("- Glossary: docs/glossary.md");
+  if (hasProductContext) docLines.push("- Product context: docs/product-context.md");
   const adrLine = formatFileList("docs/adr", adrs);
   if (adrLine) docLines.push(`- ADRs: ${adrLine}`);
   const featureLine = formatFileList("docs/features", features);

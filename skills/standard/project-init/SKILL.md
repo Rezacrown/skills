@@ -18,7 +18,7 @@ Check what already exists before changing anything:
 
 ### 2. Recommend setup and confirm
 Present a brief summary of what was detected and propose:
-- **Skill groups to include:** Always include `standard`, `workflow`, and `engineering`; add `frontend` if UI/React/Next/web frontend is detected; add `web3` if smart contracts, Solidity, Privy, or blockchain deps are detected.
+- **Skill groups to include:** Always include `standard`, `workflow`, and `engineering`; add `frontend` if UI/React/Next/web frontend is detected; add `marketing` if the project ships a public landing page, README positioning, or SEO metadata; add `web3` if smart contracts, Solidity, Privy, or blockchain deps are detected.
 - **Hooks:** Install the passive `SessionStart` radar hook (`.agents/hooks.json` + `.agents/scripts/session-radar.mjs`) unless the user prefers without it.
 - **`AGENTS.md`:** Install directly if missing; if an `AGENTS.md` already exists, propose merging only the missing sections (Communication, Shared Knowledge vs. Work Tracking, Discussion vs. Execution) without clobbering existing project rules.
 - **Knowledge & work tracking:** Confirm durable knowledge goes lazily under `docs/` (`glossary.md`, `adr/`, `features/`, `research/`) and actionable tickets go to GitHub Issues (or `.scratch/` fallback if there is no GitHub remote). Do not create empty placeholder files under `docs/`.

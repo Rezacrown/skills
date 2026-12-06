@@ -42,6 +42,7 @@ agentic-skills/
     └── technical/                    # Domain & engineering craft skills
         ├── engineering/              # codebase-design, diagram-design, tdd, prototype
         ├── frontend/                 # structuring-frontend
+        ├── marketing/                # product-context, copywriting, copy-editing, seo
         └── web3/                     # web3-architecture-grill, solidity, privy
 ```
 
@@ -67,10 +68,10 @@ Bootstrap a target repository (default groups: `standard,workflow,engineering`):
 node scripts/bootstrap.mjs /path/to/target-repo
 ```
 
-Include frontend and/or Web3 groups, or everything:
+Include frontend, marketing, and/or Web3 groups, or everything:
 
 ```bash
-node scripts/bootstrap.mjs /path/to/target-repo --groups standard,workflow,engineering,frontend
+node scripts/bootstrap.mjs /path/to/target-repo --groups standard,workflow,engineering,frontend,marketing
 node scripts/bootstrap.mjs /path/to/target-repo --groups all
 ```
 

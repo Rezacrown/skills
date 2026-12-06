@@ -9,7 +9,7 @@
  * Options:
  *   --groups <list>    Comma-separated groups or "all"
  *                      Default: standard,workflow,engineering
- *                      Available: standard, workflow, engineering, frontend, web3
+ *                      Available: standard, workflow, engineering, frontend, marketing, web3
  *   --no-hooks         Skip installing .agents/hooks.json and session-radar.mjs
  *   --no-agents-md     Skip copying AGENTS.md
  *   --force-agents-md  Overwrite existing AGENTS.md in target repo
@@ -29,6 +29,7 @@ const GROUP_PATHS = {
   workflow: "skills/workflow",
   engineering: "skills/technical/engineering",
   frontend: "skills/technical/frontend",
+  marketing: "skills/technical/marketing",
   web3: "skills/technical/web3",
 };
 

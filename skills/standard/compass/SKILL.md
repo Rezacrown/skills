@@ -41,6 +41,7 @@ Before describing a skill's exact procedure or advising to skip a step, read tha
 
 - **Engineering craft:** `codebase-design` (deep modules & seams), `diagram-design` (editorial HTML+SVG visuals), `tdd` (vertical red-green slices), `prototype`
 - **Frontend:** `structuring-frontend` (5-layer modular architecture)
+- **Marketing & Copy:** `product-context` (`docs/product-context.md`), `copywriting` (landing/README/UI copy, zero AI slop), `copy-editing` (tighten & de-slop), `seo` (CRO, technical/AI SEO, Next.js & frontend metadata)
 - **Web3:** `web3-architecture-grill`, `solidity`, `privy`
 
 ## Standard & meta

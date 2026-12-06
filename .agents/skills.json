@@ -4,6 +4,7 @@
     { "path": "skills/workflow" },
     { "path": "skills/technical/engineering" },
     { "path": "skills/technical/frontend" },
+    { "path": "skills/technical/marketing" },
     { "path": "skills/technical/web3" }
   ]
 }
