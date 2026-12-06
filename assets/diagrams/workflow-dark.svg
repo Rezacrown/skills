@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 396" width="880" height="396" role="img" aria-labelledby="wf-dark-title wf-dark-desc">
+  <title id="wf-dark-title">Multi-Session Knowledge and Execution Workflow</title>
+  <desc id="wf-dark-desc">Main Agent sessions capture durable knowledge in repo docs and break work into GitHub Issues, while Execution Sessions orient via a passive SessionStart radar and stop to confirm on conflicts.</desc>
+
+  <defs>
+    <marker id="wf-dark-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9aa4b6"/>
+    </marker>
+    <marker id="wf-dark-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#e87ea3"/>
+    </marker>
+    <marker id="wf-dark-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#739fdf"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0.5" y="0.5" width="879" height="395" rx="10" fill="#0d1117" stroke="#2a313c" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="28" y="30" fill="#9aa4b6" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.4">ARCHITECTURE · MULTI-SESSION WORKFLOW</text>
+  <text x="28" y="56" fill="#e6edf3" font-size="21" font-family="Georgia, 'Times New Roman', serif">Shared Knowledge &amp; Execution Flow</text>
+
+  <!-- ZONES (offset y + 60) -->
+  <rect x="28" y="76" width="212" height="252" rx="8" fill="#12171f" stroke="#2a313c" stroke-width="1"/>
+  <rect x="40" y="82" width="84" height="15" rx="2" fill="#0d1117"/>
+  <text x="82" y="93" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="1.1">MAIN AGENT</text>
+
+  <rect x="312" y="76" width="236" height="252" rx="8" fill="#12171f" stroke="#2a313c" stroke-width="1"/>
+  <rect x="324" y="82" width="144" height="15" rx="2" fill="#0d1117"/>
+  <text x="396" y="93" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="1.1">SOURCE OF TRUTH</text>
+
+  <rect x="620" y="76" width="232" height="252" rx="8" fill="#12171f" stroke="#2a313c" stroke-width="1"/>
+  <rect x="632" y="82" width="140" height="15" rx="2" fill="#0d1117"/>
+  <text x="702" y="93" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="1.1">EXECUTION SESSIONS</text>
+
+  <!-- ARROWS (drawn before boxes; orthogonal only) -->
+  <!-- Node 1 -> Node 2 -->
+  <line x1="134" y1="192" x2="134" y2="234" stroke="#9aa4b6" stroke-width="1.2" marker-end="url(#wf-dark-arrow)"/>
+  <rect x="142" y="206" width="60" height="14" rx="2" fill="#12171f"/>
+  <text x="172" y="216" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">SETTLED</text>
+
+  <!-- Node 4 -> Node 3 (dashed reference) -->
+  <line x1="430" y1="236" x2="430" y2="194" stroke="#9aa4b6" stroke-width="1" stroke-dasharray="5,4" marker-end="url(#wf-dark-arrow)"/>
+  <rect x="438" y="206" width="76" height="14" rx="2" fill="#12171f"/>
+  <text x="476" y="216" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">LINKS DOCS</text>
+
+  <!-- Node 5 -> Node 6 -->
+  <line x1="736" y1="180" x2="736" y2="222" stroke="#9aa4b6" stroke-width="1.2" marker-end="url(#wf-dark-arrow)"/>
+  <rect x="744" y="194" width="52" height="14" rx="2" fill="#12171f"/>
+  <text x="770" y="204" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">ORIENT</text>
+
+  <!-- Node 1 -> Node 3 (focal) -->
+  <line x1="224" y1="140" x2="326" y2="140" stroke="#e87ea3" stroke-width="1.2" marker-end="url(#wf-dark-accent)"/>
+  <rect x="240" y="118" width="72" height="14" rx="2" fill="#0d1117"/>
+  <text x="276" y="128" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">GLOSS / ADR</text>
+
+  <!-- Node 2 -> Node 3 (orthogonal elbow r=8) -->
+  <path d="M 224,256 H 268 Q 276,256 276,248 V 176 Q 276,168 284,168 H 326" fill="none" stroke="#e87ea3" stroke-width="1.2" marker-end="url(#wf-dark-accent)"/>
+  <rect x="232" y="204" width="38" height="14" rx="2" fill="#0d1117"/>
+  <text x="251" y="214" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">SPEC</text>
+
+  <!-- Node 2 -> Node 4 (GitHub API) -->
+  <line x1="224" y1="284" x2="326" y2="284" stroke="#739fdf" stroke-width="1.2" marker-end="url(#wf-dark-link)"/>
+  <rect x="248" y="262" width="56" height="14" rx="2" fill="#0d1117"/>
+  <text x="276" y="272" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">TICKETS</text>
+
+  <!-- Node 3 -> Node 5 (passive radar) -->
+  <line x1="532" y1="140" x2="634" y2="140" stroke="#9aa4b6" stroke-width="1" stroke-dasharray="5,4" marker-end="url(#wf-dark-arrow)"/>
+  <rect x="556" y="118" width="56" height="14" rx="2" fill="#0d1117"/>
+  <text x="584" y="128" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">INDEXES</text>
+
+  <!-- Node 3 -> Node 6 (focal read) -->
+  <path d="M 532,172 H 576 Q 584,172 584,180 V 240 Q 584,248 592,248 H 634" fill="none" stroke="#e87ea3" stroke-width="1.2" marker-end="url(#wf-dark-accent)"/>
+  <rect x="538" y="204" width="40" height="14" rx="2" fill="#0d1117"/>
+  <text x="558" y="214" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">READ</text>
+
+  <!-- Node 4 -> Node 6 (GitHub issues) -->
+  <line x1="532" y1="284" x2="634" y2="284" stroke="#739fdf" stroke-width="1.2" marker-end="url(#wf-dark-link)"/>
+  <rect x="558" y="262" width="52" height="14" rx="2" fill="#0d1117"/>
+  <text x="584" y="272" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">ISSUES</text>
+
+  <!-- NODES -->
+  <!-- Node 1: Grill -->
+  <rect x="44" y="116" width="180" height="76" rx="6" fill="#161b22" stroke="#363f4d" stroke-width="1"/>
+  <rect x="54" y="124" width="44" height="15" rx="2" fill="none" stroke="#2a313c" stroke-width="0.9"/>
+  <text x="76" y="135" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.7">GRILL</text>
+  <text x="134" y="158" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">Design &amp; Feature</text>
+  <text x="134" y="176" fill="#9aa4b6" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">grill-arch / feature</text>
+
+  <!-- Node 2: Plan -->
+  <rect x="44" y="236" width="180" height="76" rx="6" fill="#161b22" stroke="#363f4d" stroke-width="1"/>
+  <rect x="54" y="244" width="40" height="15" rx="2" fill="none" stroke="#2a313c" stroke-width="0.9"/>
+  <text x="74" y="255" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.7">PLAN</text>
+  <text x="134" y="278" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">Spec &amp; Breakdown</text>
+  <text x="134" y="296" fill="#9aa4b6" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">to-spec / to-tickets</text>
+
+  <!-- Node 3: Repo docs/ (FOCAL #1) -->
+  <rect x="328" y="116" width="204" height="76" rx="6" fill="#261820" stroke="#e87ea3" stroke-width="1.2"/>
+  <rect x="338" y="124" width="68" height="15" rx="2" fill="none" stroke="#6e384c" stroke-width="0.9"/>
+  <text x="372" y="135" fill="#e87ea3" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.7">KNOWLEDGE</text>
+  <text x="430" y="158" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">Repo docs/</text>
+  <text x="430" y="176" fill="#9aa4b6" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">glossary · adr · features</text>
+
+  <!-- Node 4: GitHub Issues -->
+  <rect x="328" y="236" width="204" height="76" rx="6" fill="#1c222b" stroke="#363f4d" stroke-width="1" stroke-dasharray="4,3"/>
+  <rect x="338" y="244" width="46" height="15" rx="2" fill="none" stroke="#2a313c" stroke-width="0.9"/>
+  <text x="361" y="255" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.7">TASKS</text>
+  <text x="430" y="278" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">GitHub Issues</text>
+  <text x="430" y="296" fill="#9aa4b6" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">vertical slices · edges</text>
+
+  <!-- Node 5: SessionStart Radar -->
+  <rect x="636" y="116" width="200" height="64" rx="6" fill="#1c222b" stroke="#9aa4b6" stroke-width="1"/>
+  <rect x="646" y="124" width="40" height="15" rx="2" fill="none" stroke="#2a313c" stroke-width="0.9"/>
+  <text x="666" y="135" fill="#9aa4b6" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.7">HOOK</text>
+  <text x="736" y="156" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">SessionStart Radar</text>
+  <text x="736" y="171" fill="#9aa4b6" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">passive docs + issues</text>
+
+  <!-- Node 6: Implement & Review (FOCAL #2) -->
+  <rect x="636" y="224" width="200" height="88" rx="6" fill="#261820" stroke="#e87ea3" stroke-width="1.2"/>
+  <rect x="646" y="232" width="58" height="15" rx="2" fill="none" stroke="#6e384c" stroke-width="0.9"/>
+  <text x="675" y="243" fill="#e87ea3" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.7">EXECUTE</text>
+  <text x="736" y="270" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">Implement &amp; Review</text>
+  <text x="736" y="288" fill="#9aa4b6" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">stop &amp; confirm gate</text>
+
+  <!-- Legend -->
+  <line x1="28" y1="352" x2="852" y2="352" stroke="#2a313c" stroke-width="1"/>
+  <text x="28" y="374" fill="#9aa4b6" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.2">LEGEND</text>
+  <line x1="104" y1="370" x2="132" y2="370" stroke="#e87ea3" stroke-width="1.4" marker-end="url(#wf-dark-accent)"/>
+  <text x="140" y="374" fill="#9aa4b6" font-size="10.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Durable knowledge</text>
+  <line x1="268" y1="370" x2="296" y2="370" stroke="#739fdf" stroke-width="1.4" marker-end="url(#wf-dark-link)"/>
+  <text x="304" y="374" fill="#9aa4b6" font-size="10.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">GitHub Issues</text>
+  <line x1="408" y1="370" x2="436" y2="370" stroke="#9aa4b6" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#wf-dark-arrow)"/>
+  <text x="444" y="374" fill="#9aa4b6" font-size="10.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Passive pointer</text>
+  <rect x="556" y="364" width="14" height="12" rx="3" fill="#261820" stroke="#e87ea3" stroke-width="1.2"/>
+  <text x="576" y="374" fill="#9aa4b6" font-size="10.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Focal anchor</text>
+</svg>

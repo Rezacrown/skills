@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 392" width="880" height="392" role="img" aria-labelledby="ag-light-title ag-light-desc">
+  <title id="ag-light-title">Composable Core Agents and UI-First Flow</title>
+  <desc id="ag-light-desc">The Main Agent composes seven workflow-agnostic core specialists across discovery, UI-first mock building, gap checking against specs, production implementation, and read-only verification backed by 26 skills.</desc>
+
+  <defs>
+    <marker id="ag-light-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#545d75"/>
+    </marker>
+    <marker id="ag-light-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#c0436f"/>
+    </marker>
+    <marker id="ag-light-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0.5" y="0.5" width="879" height="391" rx="10" fill="#f7f6f9" stroke="#dcd9e4" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="28" y="30" fill="#545d75" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.4">COMPOSITION · THIN AGENTS, DEEP SKILLS</text>
+  <text x="28" y="56" fill="#242838" font-size="21" font-family="Georgia, 'Times New Roman', serif">7 Core Specialists &amp; UI-First Reconciliation</text>
+
+  <!-- Main Agent Top Bar -->
+  <rect x="28" y="76" width="824" height="44" rx="6" fill="#efedf3" stroke="#545d75" stroke-width="1"/>
+  <rect x="40" y="90" width="90" height="16" rx="2" fill="none" stroke="#dcd9e4" stroke-width="0.9"/>
+  <text x="85" y="101" fill="#545d75" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.8">ORCHESTRATOR</text>
+  <text x="464" y="102" fill="#242838" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">Main Agent (composes any subset · injects domain skills via brief · confirms user decisions)</text>
+
+  <!-- Core Specialists Container Zone -->
+  <rect x="28" y="156" width="824" height="120" rx="8" fill="#f0eff4" stroke="#dcd9e4" stroke-width="1"/>
+  <rect x="40" y="162" width="320" height="15" rx="2" fill="#f7f6f9"/>
+  <text x="200" y="173" fill="#545d75" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="1.1">COMPOSABLE CORE SPECIALISTS (agents/core/)</text>
+
+  <!-- ARROWS: Top <-> Middle -->
+  <!-- Main Agent -> Core Zone (Dispatch) -->
+  <line x1="256" y1="120" x2="256" y2="154" stroke="#c0436f" stroke-width="1.2" marker-end="url(#ag-light-accent)"/>
+  <rect x="264" y="130" width="144" height="14" rx="2" fill="#f7f6f9"/>
+  <text x="336" y="140" fill="#545d75" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">DISPATCH + BRIEF</text>
+
+  <!-- Core Zone -> Main Agent (Escalate / Gap Call) -->
+  <line x1="596" y1="156" x2="596" y2="122" stroke="#545d75" stroke-width="1.1" stroke-dasharray="5,4" marker-end="url(#ag-light-arrow)"/>
+  <rect x="604" y="130" width="144" height="14" rx="2" fill="#f7f6f9"/>
+  <text x="676" y="140" fill="#545d75" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">GAP CALL / CONFIRM</text>
+
+  <!-- Horizontal flow inside Core Zone: ui-builder -> gap-checker -> implementer -> reviewer -->
+  <line x1="336" y1="226" x2="366" y2="226" stroke="#c0436f" stroke-width="1.2" marker-end="url(#ag-light-accent)"/>
+  <line x1="504" y1="226" x2="534" y2="226" stroke="#c0436f" stroke-width="1.2" marker-end="url(#ag-light-accent)"/>
+  <line x1="672" y1="226" x2="702" y2="226" stroke="#545d75" stroke-width="1.2" marker-end="url(#ag-light-arrow)"/>
+
+  <!-- ARROWS: Middle -> Bottom Foundation -->
+  <line x1="256" y1="276" x2="256" y2="310" stroke="#545d75" stroke-width="1.1" stroke-dasharray="5,4" marker-end="url(#ag-light-arrow)"/>
+  <rect x="264" y="286" width="96" height="14" rx="2" fill="#f7f6f9"/>
+  <text x="312" y="296" fill="#545d75" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">LOAD SKILLS</text>
+
+  <line x1="596" y1="276" x2="596" y2="310" stroke="#2e5aa8" stroke-width="1.2" marker-end="url(#ag-light-link)"/>
+  <rect x="604" y="286" width="132" height="14" rx="2" fill="#f7f6f9"/>
+  <text x="670" y="296" fill="#545d75" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.6">READ DOCS / ISSUES</text>
+
+  <!-- 5 Specialist Cards inside Core Zone (representing all 7 agents cleanly) -->
+  <!-- Card 1: explorer / researcher -->
+  <rect x="44" y="190" width="136" height="72" rx="6" fill="#ffffff" stroke="#c9c6d4" stroke-width="1"/>
+  <rect x="52" y="198" width="44" height="14" rx="2" fill="none" stroke="#dcd9e4" stroke-width="0.9"/>
+  <text x="74" y="208" fill="#545d75" font-size="8.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">RECON</text>
+  <text x="112" y="230" fill="#242838" font-size="11.5" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">explorer · research</text>
+  <text x="112" y="248" fill="#545d75" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">code + web fetch</text>
+
+  <!-- Card 2: ui-builder -->
+  <rect x="200" y="190" width="136" height="72" rx="6" fill="#ffffff" stroke="#c9c6d4" stroke-width="1"/>
+  <rect x="208" y="198" width="52" height="14" rx="2" fill="none" stroke="#dcd9e4" stroke-width="0.9"/>
+  <text x="234" y="208" fill="#545d75" font-size="8.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">UI MOCK</text>
+  <text x="268" y="230" fill="#242838" font-size="12" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">ui-builder</text>
+  <text x="268" y="248" fill="#545d75" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">mock adapter seams</text>
+
+  <!-- Card 3: gap-checker (FOCAL #1) -->
+  <rect x="368" y="190" width="136" height="72" rx="6" fill="#fcf1f5" stroke="#c0436f" stroke-width="1.2"/>
+  <rect x="376" y="198" width="60" height="14" rx="2" fill="none" stroke="#dba3b7" stroke-width="0.9"/>
+  <text x="406" y="208" fill="#c0436f" font-size="8.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">READ-ONLY</text>
+  <text x="436" y="230" fill="#242838" font-size="12" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">gap-checker</text>
+  <text x="436" y="248" fill="#545d75" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">UI vs. spec gaps</text>
+
+  <!-- Card 4: implementer (FOCAL #2) -->
+  <rect x="536" y="190" width="136" height="72" rx="6" fill="#fcf1f5" stroke="#c0436f" stroke-width="1.2"/>
+  <rect x="544" y="198" width="44" height="14" rx="2" fill="none" stroke="#dba3b7" stroke-width="0.9"/>
+  <text x="566" y="208" fill="#c0436f" font-size="8.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">BUILD</text>
+  <text x="604" y="230" fill="#242838" font-size="12" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">implementer</text>
+  <text x="604" y="248" fill="#545d75" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">prod code · tdd</text>
+
+  <!-- Card 5: reviewer / debugger -->
+  <rect x="704" y="190" width="132" height="72" rx="6" fill="#ffffff" stroke="#c9c6d4" stroke-width="1"/>
+  <rect x="712" y="198" width="48" height="14" rx="2" fill="none" stroke="#dcd9e4" stroke-width="0.9"/>
+  <text x="736" y="208" fill="#545d75" font-size="8.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">VERIFY</text>
+  <text x="770" y="230" fill="#242838" font-size="11.5" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">reviewer · debug</text>
+  <text x="770" y="248" fill="#545d75" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">audit · red loop</text>
+
+  <!-- Bottom Shared Foundation Bar -->
+  <rect x="28" y="312" width="824" height="56" rx="6" fill="#efedf3" stroke="#c9c6d4" stroke-width="1"/>
+  <text x="440" y="335" fill="#242838" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">26 Modular Skills + Repo docs/ + GitHub Issues</text>
+  <text x="440" y="353" fill="#545d75" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">standard (3) · workflow (11) · engineering (4) · frontend (1) · marketing (4) · web3 (3)</text>
+</svg>
